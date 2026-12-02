@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.example.biglan.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "biglan.refmap.json",
+  "mixins": ["PlayerListAccessor"],
+  "injectors": { "defaultRequire": 1 }
+}
